@@ -10,6 +10,7 @@
       (list "~/org/main.org"
 	    "~/org/hours.org"
 	    "~/org/daily_tasks.org"
+	    "~/org/claude.org"
 	    ))
 
 (setq org-todo-keywords
@@ -19,4 +20,5 @@
       '(("t" "All TODOs" alltodo ""
          ((org-agenda-files '("~/org/main.org"
 			      "~/org/daily_tasks.org"
+			      "~/org/claude.org"
 			      ))))))
