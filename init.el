@@ -62,6 +62,7 @@
    "./langs/setup-python.el"
    "./langs/setup-terraform.el"
    "./langs/setup-typescript.el"
+   "./langs/setup-roc.el"
    ))
 
 ;; If this is a mac, do some mac stuff
