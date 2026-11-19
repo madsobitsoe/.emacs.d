@@ -22,9 +22,13 @@
       (treesit-install-language-grammar lang))))
 
 (defun mads/typescript-mode-setup ()
-  "Configure TS/TSX buffer: tab-width and format on save."
-  (setq tab-width 2)
-  (add-hook 'before-save-hook #'eglot-format-buffer nil t))
+  (setq-local indent-tabs-mode nil)
+  (setq tab-width 2))
+
+(use-package apheleia
+  :ensure t
+  :config
+  (apheleia-global-mode +1))
 
 (use-package typescript-ts-mode
   :ensure nil ;; built-in since Emacs 29
