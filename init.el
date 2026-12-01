@@ -63,6 +63,8 @@
    "./langs/setup-terraform.el"
    "./langs/setup-typescript.el"
    "./langs/setup-roc.el"
+   "./langs/setup-rust.el"
+   "./langs/setup-fsharp.el"
    ))
 
 ;; If this is a mac, do some mac stuff
@@ -75,3 +77,9 @@
 (setq custom-file (expand-file-name "custom.el" mads/load-path))
 (when (file-exists-p custom-file)
   (load custom-file))
+
+;; Per-buffer direnv environments (e.g. nix flakes via .envrc), so eglot
+;; picks up project toolchains. Enabled last so its hook runs before other
+;; modes look up executables.
+(use-package envrc
+  :hook (after-init . envrc-global-mode))
